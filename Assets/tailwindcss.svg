@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" rx="22" fill="#0F172A"/>
+  <path d="M36 52 C42 40, 52 40, 60 48 C68 56, 78 56, 84 44 C78 56, 68 56, 60 48 C52 40, 42 40, 36 52 Z" fill="#38BDF8" stroke="#38BDF8" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M26 72 C32 60, 42 60, 50 68 C58 76, 68 76, 74 64 C68 76, 58 76, 50 68 C42 60, 32 60, 26 72 Z" fill="#38BDF8" stroke="#38BDF8" stroke-width="6" stroke-linejoin="round"/>
+  <text x="60" y="102" fill="#38BDF8" font-family="Kanit, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">TAILWIND</text>
+</svg>

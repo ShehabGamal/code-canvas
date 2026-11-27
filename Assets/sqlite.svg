@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" rx="22" fill="#003B57"/>
+  <ellipse cx="60" cy="36" rx="32" ry="11" fill="#38BDF8"/>
+  <path d="M28 36 V80 C28 86 42 91 60 91 C78 91 92 86 92 80 V36" fill="none" stroke="#38BDF8" stroke-width="5"/>
+  <text x="60" y="70" fill="#FFFFFF" font-family="Kanit, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">SQLite</text>
+</svg>

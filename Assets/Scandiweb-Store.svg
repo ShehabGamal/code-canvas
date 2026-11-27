@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 560" width="744" height="560">
+  <defs>
+    <linearGradient id="scbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1F2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="744" height="560" fill="url(#scbg)"/>
+  <rect x="36" y="36" width="672" height="488" rx="18" fill="#182234" stroke="#5ECE7B" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="64" y="64" width="250" height="28" rx="14" fill="#5ECE7B" fill-opacity="0.2"/>
+  <text x="189" y="83" fill="#5ECE7B" font-family="Kanit, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.2">REACT • GRAPHQL • PHP 8 OOP</text>
+  <text x="64" y="142" fill="#FFFFFF" font-family="Kanit, Arial, sans-serif" font-size="36" font-weight="700">SCANDIWEB E-COMMERCE</text>
+  <text x="64" y="176" fill="#9CA3AF" font-family="Kanit, Arial, sans-serif" font-size="17">Full-Stack Storefront • Configurable Attributes &amp; GraphQL Mutations</text>
+  <!-- Product Grid Cards -->
+  <rect x="64" y="212" width="192" height="270" rx="12" fill="#111827" stroke="#374151"/>
+  <rect x="80" y="228" width="160" height="120" rx="8" fill="#1F2937"/>
+  <text x="92" y="382" fill="#F9FAFB" font-family="Kanit, Arial, sans-serif" font-size="16" font-weight="600">Apollo Running Short</text>
+  <text x="92" y="410" fill="#5ECE7B" font-family="Kanit, Arial, sans-serif" font-size="20" font-weight="700">$50.00</text>
+  <circle cx="220" cy="402" r="18" fill="#5ECE7B"/>
+  <text x="220" y="408" fill="#111827" font-family="Kanit, Arial, sans-serif" font-size="16" font-weight="800" text-anchor="middle">+</text>
+  <rect x="276" y="212" width="192" height="270" rx="12" fill="#111827" stroke="#5ECE7B" stroke-width="1.5"/>
+  <rect x="292" y="228" width="160" height="120" rx="8" fill="#1F2937"/>
+  <text x="304" y="382" fill="#F9FAFB" font-family="Kanit, Arial, sans-serif" font-size="16" font-weight="600">iMac 2021 24-inch</text>
+  <text x="304" y="410" fill="#5ECE7B" font-family="Kanit, Arial, sans-serif" font-size="20" font-weight="700">$1,688.00</text>
+  <rect x="304" y="432" width="136" height="28" rx="6" fill="#5ECE7B"/>
+  <text x="372" y="451" fill="#111827" font-family="Kanit, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">ADD TO CART</text>
+  <!-- GraphQL Schema Card -->
+  <rect x="488" y="212" width="192" height="270" rx="12" fill="#111827" stroke="#374151"/>
+  <text x="508" y="252" fill="#E10098" font-family="monospace" font-size="14" font-weight="700">mutationOrder {</text>
+  <text x="520" y="282" fill="#93C5FD" font-family="monospace" font-size="12">createOrder(items)</text>
+  <text x="520" y="310" fill="#A7F3D0" font-family="monospace" font-size="12">attributes {</text>
+  <text x="532" y="336" fill="#FDE68A" font-family="monospace" font-size="12">size, color,</text>
+  <text x="532" y="362" fill="#FDE68A" font-family="monospace" font-size="12">capacity</text>
+  <text x="520" y="388" fill="#A7F3D0" font-family="monospace" font-size="12">}</text>
+  <text x="508" y="414" fill="#E10098" font-family="monospace" font-size="14" font-weight="700">}</text>
+</svg>

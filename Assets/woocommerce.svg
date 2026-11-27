@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" rx="22" fill="#96588A"/>
+  <rect x="14" y="30" width="92" height="54" rx="14" fill="#FFFFFF"/>
+  <text x="60" y="67" fill="#96588A" font-family="Kanit, Arial, sans-serif" font-size="32" font-weight="800" text-anchor="middle">WOO</text>
+</svg>

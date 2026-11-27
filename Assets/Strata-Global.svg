@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 560" width="744" height="560">
+  <defs>
+    <linearGradient id="sbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06141F"/>
+      <stop offset="100%" stop-color="#0F2942"/>
+    </linearGradient>
+  </defs>
+  <rect width="744" height="560" fill="url(#sbg)"/>
+  <rect x="36" y="36" width="672" height="488" rx="18" fill="#0B1D30" stroke="#10B981" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="64" y="64" width="230" height="28" rx="14" fill="#10B981" fill-opacity="0.18"/>
+  <text x="179" y="83" fill="#34D399" font-family="Kanit, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.2">CORE WEB VITALS • MU-PLUGIN</text>
+  <text x="64" y="142" fill="#FFFFFF" font-family="Kanit, Arial, sans-serif" font-size="34" font-weight="700">STRATA GLOBAL SUPPLY CHAIN</text>
+  <text x="64" y="176" fill="#94A3B8" font-family="Kanit, Arial, sans-serif" font-size="17">Enterprise B2B WordPress Redesign &amp; Speed Optimization</text>
+  <!-- Gauge / Score Card -->
+  <rect x="64" y="212" width="280" height="270" rx="14" fill="#071320" stroke="#1E3A5F" stroke-width="1.5"/>
+  <circle cx="204" cy="322" r="74" fill="none" stroke="#1E293B" stroke-width="14"/>
+  <circle cx="204" cy="322" r="74" fill="none" stroke="#10B981" stroke-width="14" stroke-dasharray="450 465" stroke-linecap="round" transform="rotate(-90 204 322)"/>
+  <text x="204" y="334" fill="#34D399" font-family="Kanit, Arial, sans-serif" font-size="40" font-weight="800" text-anchor="middle">98</text>
+  <text x="204" y="436" fill="#E2E8F0" font-family="Kanit, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Google PageSpeed Score</text>
+  <text x="204" y="460" fill="#38BDF8" font-family="monospace" font-size="13" text-anchor="middle">5.2s Legacy → 0.8s LCP</text>
+  <!-- Metrics Column -->
+  <rect x="368" y="212" width="312" height="80" rx="12" fill="#071320" stroke="#10B981" stroke-opacity="0.35"/>
+  <text x="392" y="246" fill="#94A3B8" font-family="monospace" font-size="13">LARGEST CONTENTFUL PAINT (LCP)</text>
+  <text x="392" y="276" fill="#34D399" font-family="Kanit, Arial, sans-serif" font-size="24" font-weight="700">0.8s  (-85% Load Time)</text>
+  <rect x="368" y="307" width="312" height="80" rx="12" fill="#071320" stroke="#38BDF8" stroke-opacity="0.35"/>
+  <text x="392" y="341" fill="#94A3B8" font-family="monospace" font-size="13">INTERACTION TO NEXT PAINT (INP)</text>
+  <text x="392" y="371" fill="#38BDF8" font-family="Kanit, Arial, sans-serif" font-size="24" font-weight="700">42ms  (Zero Render Blocking)</text>
+  <rect x="368" y="402" width="312" height="80" rx="12" fill="#071320" stroke="#F6C667" stroke-opacity="0.35"/>
+  <text x="392" y="436" fill="#94A3B8" font-family="monospace" font-size="13">B2B ENTERPRISE CONVERSION LIFT</text>
+  <text x="392" y="466" fill="#F6C667" font-family="Kanit, Arial, sans-serif" font-size="24" font-weight="700">+42% Qualified Demo Leads</text>
+</svg>

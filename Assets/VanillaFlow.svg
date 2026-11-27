@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 560" width="744" height="560">
+  <defs>
+    <linearGradient id="vfbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#311042"/>
+    </linearGradient>
+  </defs>
+  <rect width="744" height="560" fill="url(#vfbg)"/>
+  <rect x="36" y="36" width="672" height="488" rx="18" fill="#151336" stroke="#F6C667" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="64" y="64" width="246" height="28" rx="14" fill="#F6C667" fill-opacity="0.18"/>
+  <text x="187" y="83" fill="#F6C667" font-family="Kanit, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.2">ZERO-FRAMEWORK ES6+ JAVASCRIPT</text>
+  <text x="64" y="142" fill="#FFFFFF" font-family="Kanit, Arial, sans-serif" font-size="38" font-weight="700">VANILLAFLOW TASKS</text>
+  <text x="64" y="176" fill="#C4B5FD" font-family="Kanit, Arial, sans-serif" font-size="17">Drag-and-Drop Reordering • Live Search • Undo Stack • Dark Mode</text>
+  <!-- Task List Mockup -->
+  <rect x="64" y="216" width="616" height="72" rx="12" fill="#1E1B4B" stroke="#34D399" stroke-width="1.5"/>
+  <circle cx="104" cy="252" r="14" fill="#34D399"/>
+  <text x="104" y="257" fill="#0F172A" font-family="Kanit, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="middle">✓</text>
+  <text x="138" y="258" fill="#F8FAFC" font-family="Kanit, Arial, sans-serif" font-size="18" font-weight="600">Ship zero-dependency drag-and-drop DOM engine</text>
+  <rect x="550" y="238" width="104" height="28" rx="14" fill="#34D399" fill-opacity="0.2"/>
+  <text x="602" y="257" fill="#34D399" font-family="monospace" font-size="12" text-anchor="middle">COMPLETED</text>
+
+  <rect x="64" y="306" width="616" height="72" rx="12" fill="#1E1B4B" stroke="#F6C667" stroke-width="1.5"/>
+  <circle cx="104" cy="342" r="14" fill="none" stroke="#F6C667" stroke-width="3"/>
+  <text x="138" y="348" fill="#F8FAFC" font-family="Kanit, Arial, sans-serif" font-size="18" font-weight="600">Implement instant category filter &amp; debounced search</text>
+  <rect x="550" y="328" width="104" height="28" rx="14" fill="#F6C667" fill-opacity="0.2"/>
+  <text x="602" y="347" fill="#F6C667" font-family="monospace" font-size="12" text-anchor="middle">IN PROGRESS</text>
+
+  <rect x="64" y="396" width="616" height="72" rx="12" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.5"/>
+  <circle cx="104" cy="432" r="14" fill="none" stroke="#818CF8" stroke-width="3"/>
+  <text x="138" y="438" fill="#F8FAFC" font-family="Kanit, Arial, sans-serif" font-size="18" font-weight="600">Persist state &amp; undo history in LocalStorage</text>
+  <rect x="550" y="418" width="104" height="28" rx="14" fill="#818CF8" fill-opacity="0.2"/>
+  <text x="602" y="437" fill="#818CF8" font-family="monospace" font-size="12" text-anchor="middle">ARCHITECTURE</text>
+</svg>

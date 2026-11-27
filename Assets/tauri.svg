@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" rx="22" fill="#0F172A"/>
+  <circle cx="48" cy="48" r="22" fill="none" stroke="#24C8DB" stroke-width="7"/>
+  <circle cx="72" cy="72" r="22" fill="none" stroke="#F6C667" stroke-width="7"/>
+  <text x="60" y="109" fill="#24C8DB" font-family="Kanit, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">TAURI</text>
+</svg>

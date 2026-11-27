@@ -15,10 +15,10 @@ CodeCanvas is a responsive portfolio website designed to showcase my frontend de
 
 ### 2. Sections
 - **Hero Section**: Eye-catching introduction with animated elements
-- **Work/Projects**: Showcase of portfolio projects with interactive cards
-- **Skills**: Visual representation of technical skills
-- **About**: Personal introduction and background information
-- **Contact**: Contact form with validation and social media links
+- **Work/Projects**: Showcase of 13 portfolio projects across WordPress/WooCommerce/Elementor, Full-Stack/Local-First Desktop, and React/React Native/TypeScript with interactive flip cards
+- **Skills**: Visual representation of 16 technical skills (HTML5, CSS3, JavaScript, TypeScript, React, React Native, Tailwind CSS, Styled Components, WordPress, WooCommerce, Elementor, PHP 8, Node.js, SQLite, GraphQL, Tauri v2)
+- **About**: Personal introduction and full-stack engineering background
+- **Contact**: Social media and direct contact links
 
 ### 3. Interactive Elements
 - Smooth scrolling navigation

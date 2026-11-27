@@ -455,13 +455,16 @@ body {
 }
 .section .skills-container {
   width: 1162px;
-  height: 273px;
+  min-height: 273px;
+  height: auto;
+  padding: 28px 24px;
+  box-sizing: border-box;
   background-color: var(--text-on-brand);
   display: flex;
-  justify-content: flex-start;
+  justify-content: center;
   align-items: center;
   flex-flow: row wrap;
-  gap: 20px;
+  gap: 24px;
 }
 .section .skills-container .skill-img {
   margin: 0 auto;
@@ -533,7 +536,8 @@ body {
   margin-top: 208px;
   margin-left: -1280px;
   width: 689px;
-  height: 336px;
+  min-height: 336px;
+  height: auto;
   gap: 10px;
   backdrop-filter: blur(10px);
   background: var(--bg-blur);

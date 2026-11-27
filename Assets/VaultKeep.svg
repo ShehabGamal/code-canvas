@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 560" width="744" height="560">
+  <defs>
+    <linearGradient id="vbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04151F"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="744" height="560" fill="url(#vbg)"/>
+  <rect x="36" y="36" width="672" height="488" rx="18" fill="#091E2C" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="64" y="64" width="265" height="28" rx="14" fill="#14B8A6" fill-opacity="0.2"/>
+  <text x="196" y="83" fill="#2DD4BF" font-family="Kanit, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.2">TAURI V2 (RUST) • ARGON2ID WASM</text>
+  <text x="64" y="142" fill="#FFFFFF" font-family="Kanit, Arial, sans-serif" font-size="38" font-weight="700">VAULTKEEP SECURITY</text>
+  <text x="64" y="176" fill="#94A3B8" font-family="Kanit, Arial, sans-serif" font-size="17">Zero-Knowledge Password Manager &amp; TOTP 2FA Authenticator</text>
+  <!-- Shield / Lock Left -->
+  <rect x="64" y="212" width="250" height="270" rx="14" fill="#05131C" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M189 248 L249 272 V334 C249 382 222 418 189 434 C156 418 129 382 129 334 V272 Z" fill="#14B8A6" fill-opacity="0.18" stroke="#2DD4BF" stroke-width="4"/>
+  <rect x="171" y="328" width="36" height="30" rx="6" fill="#F6C667"/>
+  <path d="M177 328 V314 A12 12 0 0 1 201 314 V328" fill="none" stroke="#F6C667" stroke-width="5"/>
+  <!-- TOTP & AES-256 Right -->
+  <rect x="338" y="212" width="342" height="270" rx="14" fill="#05131C" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="366" y="254" fill="#94A3B8" font-family="monospace" font-size="13">AES-256-GCM • 100% OFFLINE VAULT</text>
+  <rect x="366" y="276" width="286" height="72" rx="10" fill="#0F293A" stroke="#2DD4BF" stroke-opacity="0.4"/>
+  <text x="388" y="302" fill="#94A3B8" font-family="Kanit, Arial, sans-serif" font-size="13">LIVE TOTP 2FA TOKEN</text>
+  <text x="388" y="334" fill="#2DD4BF" font-family="monospace" font-size="28" font-weight="700" letter-spacing="4">492 817</text>
+  <rect x="366" y="368" width="286" height="84" rx="10" fill="#0F293A"/>
+  <text x="388" y="400" fill="#F8FAFC" font-family="Kanit, Arial, sans-serif" font-size="16" font-weight="600">Single-File HTML • PWA • Desktop</text>
+  <text x="388" y="428" fill="#F6C667" font-family="monospace" font-size="13">Zero Telemetry • IndexedDB Storage</text>
+</svg>

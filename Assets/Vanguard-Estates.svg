@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 560" width="744" height="560">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="55%" stop-color="#1C2541"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#F6C667"/>
+    </linearGradient>
+  </defs>
+  <rect width="744" height="560" fill="url(#bg)"/>
+  <rect x="36" y="36" width="672" height="488" rx="18" fill="#111C35" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="64" y="64" width="180" height="28" rx="14" fill="#D4AF37" fill-opacity="0.18"/>
+  <text x="154" y="83" fill="#F6C667" font-family="Kanit, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.5">PROPTECH DIRECTORY</text>
+  <text x="64" y="142" fill="#FFFFFF" font-family="Kanit, Arial, sans-serif" font-size="36" font-weight="700">VANGUARD ESTATES</text>
+  <text x="64" y="176" fill="#94A3B8" font-family="Kanit, Arial, sans-serif" font-size="17">Custom Post Type • ACF Pro Schema • WP REST API • Elementor</text>
+  <!-- Facet Sidebar + Property Cards Mockup -->
+  <rect x="64" y="210" width="170" height="276" rx="12" fill="#0B132B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="82" y="232" width="90" height="12" rx="6" fill="#F6C667"/>
+  <rect x="82" y="260" width="134" height="10" rx="5" fill="#334155"/>
+  <rect x="82" y="282" width="120" height="10" rx="5" fill="#334155"/>
+  <rect x="82" y="304" width="128" height="10" rx="5" fill="#334155"/>
+  <rect x="82" y="344" width="134" height="28" rx="6" fill="#1E293B" stroke="#D4AF37" stroke-opacity="0.5"/>
+  <text x="149" y="363" fill="#F6C667" font-family="monospace" font-size="12" text-anchor="middle">$2.5M - $25M</text>
+  <!-- Card 1 -->
+  <rect x="254" y="210" width="204" height="276" rx="12" fill="#16223F" stroke="#334155" stroke-width="1.5"/>
+  <rect x="268" y="224" width="176" height="110" rx="8" fill="#1E3A5F"/>
+  <path d="M285 320 L315 260 L345 320 Z M335 320 L375 245 L415 320 Z" fill="#38BDF8" fill-opacity="0.35"/>
+  <text x="272" y="364" fill="#F6C667" font-family="Kanit, Arial, sans-serif" font-size="20" font-weight="700">$14,850,000</text>
+  <text x="272" y="390" fill="#F8FAFC" font-family="Kanit, Arial, sans-serif" font-size="15" font-weight="600">Skyline Trophy Penthouse</text>
+  <text x="272" y="414" fill="#94A3B8" font-family="monospace" font-size="12">Manhattan, NY • 6,400 sqft</text>
+  <rect x="272" y="438" width="168" height="30" rx="6" fill="url(#gold)"/>
+  <text x="356" y="458" fill="#0B132B" font-family="Kanit, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">ACF + REST API</text>
+  <!-- Card 2 -->
+  <rect x="476" y="210" width="204" height="276" rx="12" fill="#16223F" stroke="#334155" stroke-width="1.5"/>
+  <rect x="490" y="224" width="176" height="110" rx="8" fill="#1E293B"/>
+  <rect x="520" y="246" width="48" height="88" fill="#D4AF37" fill-opacity="0.3"/>
+  <rect x="576" y="236" width="56" height="98" fill="#38BDF8" fill-opacity="0.25"/>
+  <text x="494" y="364" fill="#F6C667" font-family="Kanit, Arial, sans-serif" font-size="20" font-weight="700">$22,400,000</text>
+  <text x="494" y="390" fill="#F8FAFC" font-family="Kanit, Arial, sans-serif" font-size="15" font-weight="600">Vanguard Commercial Tower</text>
+  <text x="494" y="414" fill="#94A3B8" font-family="monospace" font-size="12">London, UK • 18,200 sqft</text>
+  <rect x="494" y="438" width="168" height="30" rx="6" fill="#0B132B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="578" y="458" fill="#38BDF8" font-family="Kanit, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">/wp-json/vanguard/v1</text>
+</svg>

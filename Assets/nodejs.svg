@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" rx="22" fill="#339933"/>
+  <polygon points="60,18 96,39 96,81 60,102 24,81 24,39" fill="#1F2937" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="60" y="69" fill="#68A063" font-family="Kanit, Arial, sans-serif" font-size="26" font-weight="800" text-anchor="middle">NODE</text>
+</svg>
