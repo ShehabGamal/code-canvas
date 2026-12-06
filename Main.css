@@ -699,6 +699,48 @@ body {
   transform: translateY(0);
 }
 
+@keyframes lazyShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes lazyImageFadeIn {
+  from {
+    opacity: 0;
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+.lazy-img:not(.is-loaded) {
+  background-image: linear-gradient(
+    110deg,
+    rgba(128, 128, 128, 0.12) 25%,
+    rgba(246, 198, 103, 0.28) 50%,
+    rgba(128, 128, 128, 0.12) 75%
+  );
+  background-size: 200% 100%;
+  animation: lazyShimmer 1.4s ease-in-out infinite;
+}
+
+.lazy-img:not(.reveal-on-scroll).is-loaded {
+  animation: lazyImageFadeIn 0.45s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lazy-img:not(.is-loaded),
+  .lazy-img:not(.reveal-on-scroll).is-loaded {
+    animation: none;
+  }
+}
+
 @media (max-width: 1200px) and (min-width: 481px) {
   .container .section {
     justify-content: center;

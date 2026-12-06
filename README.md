@@ -56,8 +56,9 @@ As mentioned above, the visual design of this portfolio belongs to Marwan Gharee
 
 ## Performance Optimizations
 
-- Optimized image assets
-- Minimized render-blocking resources
+- Viewport-driven lazy loading (`IntersectionObserver` + native `loading="lazy"` and `decoding="async"`) for all offscreen project covers, skill icons, and section imagery with shimmer skeleton placeholders and intrinsic dimensions to prevent layout shift (CLS)
+- High-priority preloading (`fetchpriority="high"`) for the above-the-fold hero portrait (LCP)
+- Non-blocking, deduplicated Google Fonts stylesheet delivery
 - Efficient CSS with minimal redundancy
 
 ## License
